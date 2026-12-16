@@ -12,7 +12,9 @@ They use the same circuits and op-amp models but solve the equations independent
 | `mc.py`, `mcstats.py` | 20,000-run Monte Carlo reference and statistics of the LTspice logs | 4 |
 | `noise2.py` | Noise estimate from datasheet specs of LT1128 / LT1792 (output: `expected_noise_real.txt`) | 5 |
 | `ascheck.py`, `render.py` | Rebuild a circuit from an `.asc` file's wires (checks wiring), draw it | all |
-| `ascgen*.py` | Generators that wrote the `.asc` files | all |
+| `ascgen*.py` | Generators that wrote the `.asc` files (`ascgen.py` holds the boxed layout) | all |
+| `equiv.py` | Proves two `.asc` files are the same circuit and simulation, ignoring layout: `python equiv.py old.asc new.asc` | all |
+| `render2.py` | Draws a preview PNG of an `.asc` file (wires, parts, labels, boxes) | all |
 
 Agreement with the LTspice runs: Steps 1-3 within about 0.1 %; Step 4 within the statistical range for 200 runs;
 Step 5 noise within 8-15 % (en_1k, vn_audio). Step 5 THD (LT1792) was within 2 dB of the slew-rate estimate.

@@ -21,6 +21,9 @@ Full instructions are in [Step-by-step reproduction](#step-by-step-reproduction)
 
 Each step folder has its own README with the test description, expected values and findings.
 
+Every schematic is drawn with titled boxes for the input source, each filter stage (with its Q), the simulation
+commands, the op-amp model and the measurement block. Parts are spaced so that names, values and net labels do not overlap.
+
 ## Files that belong together
 Every schematic `X.asc` has `X_results.csv` beside it (and `logs/X.log` where the log was saved as a file).
 - CSV columns = the `.step` parameters (e.g. `amp`, `fin`, `r`, `gbw`) followed by every `.meas` result in that schematic.
@@ -213,6 +216,7 @@ Run from inside `7_Validation_Scripts`:
 | 4 Monte Carlo | 20,000-run reference | mean and spread inside the 95 % range for 200 runs |
 | 5 Real op-amps | Datasheet-based estimates | noise within 8-15 %; LT1792 THD within 2 dB |
 | All schematics | Wiring rebuilt from the `.asc` files | no open pins; fc = 10.00 kHz (10.06 kHz with the 10 pF fix) |
+| Layout revision | `equiv.py`: every part, value, connection and directive vs. the files that produced the results | 32/32 identical |
 
 ## Key results
 | | Sallen-Key | MFB | Tow-Thomas |

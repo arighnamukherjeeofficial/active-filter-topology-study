@@ -27,5 +27,5 @@ CFG['dir']=['!.param R=10k AMP=0 FIN=1k','!.tran 0 3m 0 10n','!.options plotwins
  '!.meas TRAN pp_v3_1 PP V(v3_1) FROM 2m TO 3m','!.meas TRAN pp_v3_2 PP V(v3_2) FROM 2m TO 3m',
  '!.meas TRAN dc_out AVG V(out) FROM 2m TO 3m','!.meas TRAN peak_out MAX V(out) FROM 0.1m TO 2m']
 p='asc/Step5_TowThomas_LT1128fix_StepCheck.asc'; ascgen.tow_thomas().write(p)
-s=open(p,newline='').read().replace('SYMATTR Value SINE(0 {AMP} {FIN})','SYMATTR Value PULSE(0 1 0.1m 1u 1u 10)'); open(p,'w',newline='').write(s)
+s=open(p,newline='').read().replace('SYMATTR Value SINE(0 {AMP} {FIN})','SYMATTR Value PULSE(0 1 0.1m 1u 1u 10)').replace('INPUT (sine)','INPUT (1 V step)'); open(p,'w',newline='').write(s)
 print('ok')
