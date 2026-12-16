@@ -1,0 +1,60 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\ARIGHNA\Downloads\Step5_TowThomas_LT1128_LoopGain.net
+Start Time: Wed Dec 16 17:38:25 2026
+
+.step cf=1e-15
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step cf=2e-12
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step cf=5e-12
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step cf=1e-11
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step cf=2.2e-11
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 1.446 seconds.
+
+Files loaded:
+C:\Users\ARIGHNA\Downloads\Step5_TowThomas_LT1128_LoopGain.net
+C:\Users\ARIGHNA\AppData\Local\LTspice\lib\sub\LTC.lib
+
+
+Measurement: f_cross
+  step	mag(V(a_inj)/V(v3_1))=1 
+     1	1743545.27696
+     2	1727904.97231
+     3	1763716.11207
+     4	1926436.3998
+     5	2388501.89619
+
+Measurement: pm_deg
+  step	V(a_inj)/V(v3_1) 	at
+     1	(1.92865493311e-15dB,-2.16484484416°)	1743545.27696
+     2	(0dB,7.29354270228°)	1727904.97231
+     3	(0dB,19.7999664547°)	1763716.11207
+     4	(-1.92865493311e-15dB,34.6859115376°)	1926436.3998
+     5	(-9.64327466553e-16dB,47.3611234238°)	2388501.89619

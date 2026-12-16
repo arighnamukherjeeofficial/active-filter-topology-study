@@ -1,0 +1,165 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\ARIGHNA\Downloads\Step2_MFB_IMD.net
+Start Time: Wed Dec 16 15:10:55 2026
+Options:plotwinsize=0 numdgt=15 reltol=1e-5
+
+.step amp=0.5 ft=1000
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+reltol = 1e-05
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step amp=1 ft=1000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step amp=2 ft=1000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step amp=0.5 ft=5000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step amp=1 ft=5000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step amp=2 ft=5000
+.OP point found by inspection.
+.OP point found by inspection.
+Total elapsed time: 10.840 seconds.
+
+Files loaded:
+C:\Users\ARIGHNA\Downloads\Step2_MFB_IMD.net
+
+
+Measurement: ic1
+  step	INTEG(V(c1) )	FROM	TO
+     1	-0.000328305632284	0.002	0.012
+     2	-0.000656612066853	0.002	0.012
+     3	-0.00131323055742	0.002	0.012
+     4	-0.00123451820748	0.002	0.012
+     5	-0.00246908148809	0.002	0.012
+     6	-0.00493853003361	0.002	0.012
+
+Measurement: is1
+  step	INTEG(V(s1) )	FROM	TO
+     1	0.00120644717338	0.002	0.012
+     2	0.00241289418	0.002	0.012
+     3	0.00482578702482	0.002	0.012
+     4	0.000229930342035	0.002	0.012
+     5	0.00045977086803	0.002	0.012
+     6	0.000918811036893	0.002	0.012
+
+Measurement: h1
+  step	200*sqrt(ic1*ic1+is1*is1)
+     1	0.250063941451
+     2	0.500127892853
+     3	1.00025586538
+     4	0.251149610137
+     5	0.502304793761
+     6	1.00465501769
+
+Measurement: ic2
+  step	INTEG(V(c2) )	FROM	TO
+     1	-0.000392227435302	0.002	0.012
+     2	-0.00078445572242	0.002	0.012
+     3	-0.001568918265	0.002	0.012
+     4	-0.0012459492593	0.002	0.012
+     5	-0.00249193939752	0.002	0.012
+     6	-0.0049842117058	0.002	0.012
+
+Measurement: is2
+  step	INTEG(V(s2) )	FROM	TO
+     1	0.00118737632625	0.002	0.012
+     2	0.00237475244122	0.002	0.012
+     3	0.00474950319083	0.002	0.012
+     4	0.000153381224952	0.002	0.012
+     5	0.000306666100123	0.002	0.012
+     6	0.000612548347233	0.002	0.012
+
+Measurement: h2
+  step	200*sqrt(ic2*ic2+is2*is2)
+     1	0.250096373516
+     2	0.500192760345
+     3	1.00038562729
+     4	0.25107093475
+     5	0.50214763
+     6	1.00434220873
+
+Measurement: ic3
+  step	INTEG(V(c3) )	FROM	TO
+     1	-4.14269286736e-11	0.002	0.012
+     2	-3.31499429769e-10	0.002	0.012
+     3	-2.65477092605e-09	0.002	0.012
+     4	-2.68505312714e-09	0.002	0.012
+     5	-2.1593784793e-08	0.002	0.012
+     6	-1.76482242324e-07	0.002	0.012
+
+Measurement: is3
+  step	INTEG(V(s3) )	FROM	TO
+     1	-6.98919228194e-12	0.002	0.012
+     2	-5.5927548346e-11	0.002	0.012
+     3	-4.47894554217e-10	0.002	0.012
+     4	-4.61432297119e-09	0.002	0.012
+     5	-3.70987789103e-08	0.002	0.012
+     6	-3.02842873524e-07	0.002	0.012
+
+Measurement: h3
+  step	200*sqrt(ic3*ic3+is3*is3)
+     1	8.40247398826e-09
+     2	6.72368240181e-08
+     3	5.38457730988e-07
+     4	1.06773567474e-06
+     5	8.58512885942e-06
+     6	7.0102721174e-05
+
+Measurement: ic4
+  step	INTEG(V(c4) )	FROM	TO
+     1	-4.94053575794e-11	0.002	0.012
+     2	-3.95338527684e-10	0.002	0.012
+     3	-3.16579006269e-09	0.002	0.012
+     4	-1.98494721955e-09	0.002	0.012
+     5	-1.59637625971e-08	0.002	0.012
+     6	-1.30483980949e-07	0.002	0.012
+
+Measurement: is4
+  step	INTEG(V(s4) )	FROM	TO
+     1	-1.43036866055e-11	0.002	0.012
+     2	-1.14454141352e-10	0.002	0.012
+     3	-9.16536262075e-10	0.002	0.012
+     4	-5.69496827187e-09	0.002	0.012
+     5	-4.57868995185e-08	0.002	0.012
+     6	-3.7376389039e-07	0.002	0.012
+
+Measurement: h4
+  step	200*sqrt(ic4*ic4+is4*is4)
+     1	1.02868553175e-08
+     2	8.23145921314e-08
+     3	6.59159023021e-07
+     4	1.20619532551e-06
+     5	9.69800367865e-06
+     6	7.91771469664e-05
+
+Measurement: imd3_low_dbc
+  step	20*log10(h3/h1)
+     1	-149.472877909
+     2	-137.429477709
+     3	-125.379189798
+     4	-107.429375098
+     5	-95.3444100949
+     6	-83.1256416272
+
+Measurement: imd3_high_dbc
+  step	20*log10(h4/h1)
+     1	-147.715368811
+     2	-135.672084917
+     3	-123.622418107
+     4	-106.370297345
+     5	-94.2856995673
+     6	-82.0683421823

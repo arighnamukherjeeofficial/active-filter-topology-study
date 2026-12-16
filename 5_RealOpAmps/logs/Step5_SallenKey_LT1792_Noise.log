@@ -1,0 +1,56 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\ARIGHNA\Downloads\Step5_RealOpAmps\Step5_SallenKey_LT1792_Noise.net
+Start Time: Wed Dec 16 16:20:06 2026
+
+.step r=1000
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step r=10000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step r=100000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 0.289 seconds.
+
+Files loaded:
+C:\Users\ARIGHNA\Downloads\Step5_RealOpAmps\Step5_SallenKey_LT1792_Noise.net
+C:\Users\ARIGHNA\AppData\Local\LTspice\lib\sub\LTC.lib
+
+
+Measurement: en_1k
+  step	V(onoise) 	at
+     1	1.02857713458e-08	1000
+     2	2.68142859028e-08	1000
+     3	8.27840622719e-08	1000
+
+Measurement: vn_audio
+  step	INTEG(V(onoise) )	FROM	TO
+     1	2.54974977672e-06	20	20000
+     2	5.52558475465e-06	20	20000
+     3	1.47446086278e-05	20	20000
+
+Measurement: vn_total
+  step	INTEG(V(onoise) )	FROM	TO
+     1	1.02427475535e-05	1	10000000
+     2	1.22259800248e-05	1	10000000
+     3	2.72138055157e-05	1	10000000
+
+Measurement: dr_db
+  step	20*log10(10/sqrt(2)/vn_total)
+     1	116.781370662
+     2	115.244026406
+     3	108.293914508

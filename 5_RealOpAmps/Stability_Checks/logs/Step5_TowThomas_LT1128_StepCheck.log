@@ -1,0 +1,25 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\ARIGHNA\Downloads\Step5_TowThomas_LT1128_StepCheck.net
+Start Time: Wed Dec 16 16:57:59 2026
+Options:plotwinsize=0
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 12.399 seconds.
+
+Files loaded:
+C:\Users\ARIGHNA\Downloads\Step5_TowThomas_LT1128_StepCheck.net
+C:\Users\ARIGHNA\AppData\Local\LTspice\lib\sub\LTC.lib
+
+pp_out: PP(V(out) )=0.000819623470306 FROM 0.002 TO 0.003
+pp_v2_1: PP(V(v2_1) )=0.000823616981506 FROM 0.002 TO 0.003
+pp_v3_1: PP(V(v3_1) )=1.05067873001 FROM 0.002 TO 0.003
+pp_v3_2: PP(V(v3_2) )=1.05069154501 FROM 0.002 TO 0.003
+dc_out: AVG(V(out) )=1.0000002469 FROM 0.002 TO 0.003
+peak_out: MAX(V(out) )=1.10976159573 FROM 0.0001 TO 0.002

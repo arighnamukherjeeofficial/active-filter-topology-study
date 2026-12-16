@@ -1,0 +1,214 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\ARIGHNA\Downloads\Step5_RealOpAmps\Step5_SallenKey_LT1792_THD.net
+Start Time: Wed Dec 16 16:20:26 2026
+Options:plotwinsize=0 numdgt=15 reltol=1e-5
+
+.step amp=0.5 fin=1000
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+reltol = 1e-05
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step amp=1 fin=1000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step amp=2 fin=1000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step amp=0.5 fin=5000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step amp=1 fin=5000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step amp=2 fin=5000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 13.783 seconds.
+
+Files loaded:
+C:\Users\ARIGHNA\Downloads\Step5_RealOpAmps\Step5_SallenKey_LT1792_THD.net
+C:\Users\ARIGHNA\AppData\Local\LTspice\lib\sub\LTC.lib
+
+
+Measurement: ic1
+  step	INTEG(V(c1) )	FROM	TO
+     1	-0.000655777766343	0.002	0.012
+     2	-0.00131155553363	0.002	0.012
+     3	-0.00262311107484	0.002	0.012
+     4	-0.00244598622825	0.002	0.012
+     5	-0.00489197257498	0.002	0.012
+     6	-0.00978394609827	0.002	0.012
+
+Measurement: is1
+  step	INTEG(V(s1) )	FROM	TO
+     1	0.00241226502061	0.002	0.012
+     2	0.00482453004115	0.002	0.012
+     3	0.00964906008164	0.002	0.012
+     4	0.000468936729078	0.002	0.012
+     5	0.00093787332523	0.002	0.012
+     6	0.00187574558684	0.002	0.012
+
+Measurement: h1
+  step	200*sqrt(ic1*ic1+is1*is1)
+     1	0.499962678948
+     2	0.999925357929
+     3	1.99985071613
+     4	0.498106425763
+     5	0.996212869794
+     6	1.9924258858
+
+Measurement: ic2
+  step	INTEG(V(c2) )	FROM	TO
+     1	-7.02392459879e-16	0.002	0.012
+     2	-7.16820278333e-17	0.002	0.012
+     3	-2.3829678817e-15	0.002	0.012
+     4	-8.62629316774e-14	0.002	0.012
+     5	-9.3272824218e-14	0.002	0.012
+     6	-2.50453738638e-13	0.002	0.012
+
+Measurement: is2
+  step	INTEG(V(s2) )	FROM	TO
+     1	-2.22075029216e-15	0.002	0.012
+     2	-6.03354285124e-16	0.002	0.012
+     3	-7.81956502894e-15	0.002	0.012
+     4	-1.32482012711e-14	0.002	0.012
+     5	-1.46791814988e-14	0.002	0.012
+     6	-3.90917775353e-14	0.002	0.012
+
+Measurement: h2
+  step	200*sqrt(ic2*ic2+is2*is2)
+     1	4.6583632438e-13
+     2	1.21519497447e-13
+     3	1.63492058727e-12
+     4	1.74548654747e-11
+     5	1.88841712628e-11
+     6	5.06972355335e-11
+
+Measurement: ic3
+  step	INTEG(V(c3) )	FROM	TO
+     1	-6.43602498173e-14	0.002	0.012
+     2	-5.03492979266e-13	0.002	0.012
+     3	-4.03059709651e-12	0.002	0.012
+     4	-9.74122153078e-13	0.002	0.012
+     5	-6.59969601699e-12	0.002	0.012
+     6	-5.1814874027e-11	0.002	0.012
+
+Measurement: is3
+  step	INTEG(V(s3) )	FROM	TO
+     1	-2.87227425586e-14	0.002	0.012
+     2	-2.04405804679e-13	0.002	0.012
+     3	-1.6403440326e-12	0.002	0.012
+     4	1.08924031595e-11	0.002	0.012
+     5	8.72778637437e-11	0.002	0.012
+     6	6.98464704831e-10	0.002	0.012
+
+Measurement: h3
+  step	200*sqrt(ic3*ic3+is3*is3)
+     1	1.40957265817e-11
+     2	1.08680617068e-10
+     3	8.70320435235e-10
+     4	2.18717498668e-09
+     5	1.75054065787e-08
+     6	1.40076796803e-07
+
+Measurement: ic4
+  step	INTEG(V(c4) )	FROM	TO
+     1	-2.4981309436e-15	0.002	0.012
+     2	-5.70923069411e-16	0.002	0.012
+     3	-8.80745168665e-15	0.002	0.012
+     4	-2.93244897081e-13	0.002	0.012
+     5	-3.16836455181e-13	0.002	0.012
+     6	-8.50988674657e-13	0.002	0.012
+
+Measurement: is4
+  step	INTEG(V(s4) )	FROM	TO
+     1	-4.31044188683e-15	0.002	0.012
+     2	-9.84195429271e-16	0.002	0.012
+     3	-1.52814923513e-14	0.002	0.012
+     4	-2.58154986255e-14	0.002	0.012
+     5	-2.90917853764e-14	0.002	0.012
+     6	-7.74527477096e-14	0.002	0.012
+
+Measurement: h4
+  step	200*sqrt(ic4*ic4+is4*is4)
+     1	9.96404887004e-13
+     2	2.27560435417e-13
+     3	3.52757828373e-12
+     4	5.88758047532e-11
+     5	6.36338498938e-11
+     6	1.70901217377e-10
+
+Measurement: ic5
+  step	INTEG(V(c5) )	FROM	TO
+     1	-3.81476418687e-15	0.002	0.012
+     2	-8.33181180739e-16	0.002	0.012
+     3	-1.34463036096e-14	0.002	0.012
+     4	-4.48514188839e-13	0.002	0.012
+     5	-4.8477101697e-13	0.002	0.012
+     6	-1.30733675276e-12	0.002	0.012
+
+Measurement: is5
+  step	INTEG(V(s5) )	FROM	TO
+     1	-5.35740146961e-15	0.002	0.012
+     2	-1.16940531713e-15	0.002	0.012
+     3	-1.89669600479e-14	0.002	0.012
+     4	-3.18901408857e-14	0.002	0.012
+     5	-3.71658849297e-14	0.002	0.012
+     6	-1.1486693257e-13	0.002	0.012
+
+Measurement: h5
+  step	200*sqrt(ic5*ic5+is5*is5)
+     1	1.31535814603e-12
+     2	2.87172399486e-13
+     3	4.64994044787e-12
+     4	8.9929296378e-11
+     5	9.72387251863e-11
+     6	2.62474669049e-10
+
+Measurement: thd_db
+  step	20*log10(sqrt(h2*h2+h3*h3+h4*h4+h5*h5)/h1)
+     1	-210.933210974
+     2	-199.276254939
+     3	-187.2261573
+     4	-167.138019952
+     5	-155.103402476
+     6	-143.060297188
+
+Measurement: h2_db
+  step	20*log10(h2/h1)
+     1	-240.614084722
+     2	-258.306432347
+     3	-241.750018306
+     4	-209.108112766
+     5	-214.44508435
+     6	-211.887957943
+
+Measurement: h3_db
+  step	20*log10(h3/h1)
+     1	-210.997002389
+     2	-199.276309731
+     3	-187.226367939
+     4	-167.148772277
+     5	-155.103598917
+     6	-143.06031947
