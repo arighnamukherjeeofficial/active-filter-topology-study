@@ -4,3 +4,4 @@ __pycache__/
 *.net
 *.op.raw
 .DS_Store
+batch_run/

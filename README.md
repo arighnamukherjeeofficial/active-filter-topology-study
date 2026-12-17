@@ -15,7 +15,8 @@ schematic, the raw LTspice logs, the combined dataset, report figures, and the i
 | `5_RealOpAmps/Stability_Checks` | 11 | 3 step-response tests + 2 loop-gain (phase margin) tests: the LT1128 Tow-Thomas oscillation and its fix |
 | `5_RealOpAmps/Superseded_Logs` | - | Invalid logs kept for reference (unfixed oscillating circuit, flawed first check) |
 | `6_Analysis` | 12 | `results_all.csv` (all 2,862 results), 8 report figures, scripts |
-| `7_Validation_Scripts` | - | Independent Python solvers that produced the expected values |
+| `7_Validation_Scripts` | - | Independent Python solvers that produced the expected values, and the batch-run checker |
+| `run_all.bat` | - | Runs all schematics in one go and checks the results ([details](#run-everything-at-once-recommended)) |
 
 Full instructions are in [Step-by-step reproduction](#step-by-step-reproduction) below.
 
@@ -40,7 +41,28 @@ Every schematic `X.asc` has `X_results.csv` beside it (and `logs/X.log` where th
 - **Python 3.10+** with `numpy`, `scipy`, `matplotlib` (`pip install numpy scipy matplotlib`). Only needed for the
   data, figures and independent validation; not needed for the LTspice runs.
 
-### General procedure for every schematic
+### Run everything at once (recommended)
+LTspice runs one analysis type per simulation (`.ac`, `.tran` or `.noise`), so the 32 tests cannot be merged into a single
+schematic without changing them. Instead, `run_all.bat` (Windows) runs every schematic in LTspice batch mode, one after
+another, with no clicking:
+
+| Command | Runs |
+|---|---|
+| `run_all.bat` (or double-click it) | all 32 schematics |
+| `run_all.bat 2` | only Step 2 (any step number 1-5 works) |
+| `run_all.bat all keepraw` | all, keeping the `.raw` waveform files for plotting |
+
+For each schematic it creates the netlist (`LTspice -netlist`), simulates it (`LTspice -b`) and saves the log to
+`batch_run/logs/`. If Python is installed it then runs `7_Validation_Scripts/check_batch_run.py`, which writes one results
+CSV per schematic to `batch_run/csv/` and compares every value with the archived `_results.csv`:
+0.1 dB for dB values (both below -140 dB counts as a match), 0.5 deg for phase, 0.5 % for everything else, and
+mean/standard deviation for the Monte Carlo files (their random values change every run). The report, one PASS/FAIL line
+per schematic, is printed and saved to `batch_run/check_report.txt`. The schematics themselves are not modified.
+
+LTspice is found in its standard install folders. If it is elsewhere, set its path first:
+`set LTSPICE=D:\path\to\LTspice.exe`, then run `run_all.bat` from the same Command Prompt.
+
+### General procedure for every schematic (one file at a time)
 1. Open the `.asc` file in LTspice (File > Open).
 2. Click **Run**. Each file holds all its own settings (`.param`, `.step`, analysis, `.meas`), so nothing needs editing.
 3. Press **Ctrl+L** (View > SPICE Error Log) to see the measurements. Each `.step` line lists the parameter values for that run.
