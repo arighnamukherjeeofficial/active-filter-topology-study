@@ -18,7 +18,6 @@ and every one of them was checked against an independent prediction (1,020 check
 5. [Conclusions](#conclusions)
 6. [Assumptions and limitations](#assumptions-and-limitations)
 7. [Validation](#validation)
-8. [Changes from the first version](#changes-from-the-first-version)
 
 ---
 
@@ -250,13 +249,3 @@ The schematics and results were checked in four independent ways:
 4. **Cross-checks between tests.** The + input capacitance measured in test 5f matches the value needed to explain
    the Sallen-Key cut-off shift in test 5a within 6 %; loop gain (5d) and step response (5e) agree on which
    configurations are stable.
-
-## Changes from the first version
-The project was revised after an external technical review:
-- 32 schematics replaced by 15: all topologies per test in one file, shared op-amp library, components from design equations.
-- Corrected: the Sallen-Key stopband floor depends on GBW (was described as constant); MFB noise gain is 2 falling to 1
-  (was stated as 3); real op-amps are the LT1128 and LT1792 (one text named other parts).
-- Added: common-mode distortion and capacitor voltage-coefficient study; high-amplitude real-op-amp THD; 7-point
-  noise sweep; resistor-only and capacitor-only Monte Carlo with 1000 runs; op-amp characterisation; high-Q tests.
-- Changed: Tow-Thomas stabilising capacitor from 10 pF (35° phase margin) to 22 pF (47°), for both op-amps.
-- Conclusions limited to the conditions tested; THD below -140 dB no longer ranked.
