@@ -95,6 +95,8 @@ All real-op-amp Tow-Thomas filters use 22 pF across the inverter feedback resist
 | 1 MHz | 9995 Hz | 9904 Hz | 10243 Hz | 0.06 / 0.04 / 0.27 dB |
 | 100 MHz | 10000 Hz | 9999 Hz | 10003 Hz | 0.00 / 0.00 / 0.00 dB |
 
+![Fig. 1: cut-off error vs. op-amp GBW](figures/fig1_fc_vs_gbw.png)
+
 With a slow op-amp, Sallen-Key and MFB lose bandwidth while Tow-Thomas gains bandwidth and peaking (Q enhancement).
 Sallen-Key stopband feedthrough: the output at 10 MHz stays near -92 dB for GBW up to 3 MHz, then falls to
 -98 dB (10 MHz GBW) and -132 dB (100 MHz GBW). The floor depends on how much loop gain is left to lower the
@@ -115,9 +117,13 @@ model, as the mechanism test shows (2 V peak, 1 kHz):
 | + capacitor voltage coefficient 1e-4 /V² | -91.7 dB | -91.8 dB | -91.5 dB |
 | + capacitor voltage coefficient 1e-3 /V² | -71.6 dB | -71.6 dB | -71.5 dB |
 
+![Fig. 2: distortion mechanisms](figures/fig2_thd_mechanisms.png)
+
 Common-mode distortion affects only Sallen-Key, whose op-amp inputs follow the signal; MFB and Tow-Thomas
 inputs sit at virtual ground. Capacitor voltage coefficient affects all three equally and dominates at 1 kHz
 once it reaches 1e-4 /V². So a distortion ranking is only meaningful for a stated op-amp and capacitor type.
+
+![Fig. 8: THD with real op-amps](figures/fig8_real_thd.png)
 
 With the real op-amps (test 5b, Fig. 8), THD stays below -116 dB even at 8 V peak and 5 kHz. Values below about
 -140 dB are at the simulator's numerical floor and are reported only as "below -140 dB". The one case clearly
@@ -131,6 +137,8 @@ a noise gain of 2 at low frequency, falling towards 1 at high frequency (all res
 
 Real op-amps, R = 10k: LT1128 6.86 / 10.70 / 7.05 µV, LT1792 5.52 / 8.81 / 6.90 µV (SK / MFB / TT).
 With both real op-amps MFB is the noisiest at every resistor level.
+![Fig. 3: noise vs. resistor level with real op-amps](figures/fig3_noise_vs_R.png)
+
 The bipolar LT1128 is quieter only at low resistance: the crossover is at **4.2 kΩ (SK), 4.0 kΩ (MFB) and
 9.0 kΩ (TT)**. Above that, its 1 pA/rtHz current noise in the resistors dominates. With 10 kΩ resistors (13 nV/rtHz
 each) the LT1128's 0.85 nV/rtHz voltage noise is wasted; it pays off only with resistors of about 1-2 kΩ.
@@ -144,6 +152,8 @@ Standard deviation of fc over 1000 runs (uniform tolerances, op-amps fixed):
 | R 1 % and C 5 % | 2.09 % | 2.06 % | 2.24 % |
 | R 1 % only | 0.30 % | 0.41 % | 0.96 % |
 | C 5 % only | 2.05 % | 2.08 % | 2.04 % |
+
+![Fig. 4: Monte Carlo spread of fc](figures/fig4_montecarlo.png)
 
 With realistic capacitors (5 %) the three are indistinguishable: capacitor tolerance sets the spread.
 The resistor-only case shows the real difference in sensitivity: Tow-Thomas is about 3 times more sensitive
@@ -165,6 +175,8 @@ point breaks both the inverter's own loop and the outer biquad loop, so this is 
 | LT1128 | -2.2° | 7.3° | 19.8° | 34.7° | **47.4°** | 50.1° |
 | LT1792 | 32.7° | 38.6° | 46.9° | 58.0° | **70.7°** | 74.7° |
 
+![Fig. 5: Tow-Thomas phase margin vs. stabilising capacitor](figures/fig5_loopgain.png)
+
 Without the capacitor the LT1128 version oscillates (1.05 V peak-to-peak at the inverter output in the step
 test); with 10 or 22 pF it settles fully. 22 pF is used because 10 pF leaves only 35°, which rings.
 The loop crosses over at 1.7-2.9 MHz, well below the 10 MHz expected from a 20 MHz single-pole op-amp with a
@@ -184,6 +196,10 @@ Single stage, f0 = 10 kHz, 3 MHz op-amp (TL07x class), Q = 10:
 | Q spread, op-amp GBW ±30 % | 0.51 % | 0.14 % | 1.77 % |
 | Q spread, R 1 % and C 5 % | 2.0 % | 2.1 % | 2.6 % |
 | Output noise (10 nV/rtHz, 20 Hz-20 kHz) | 126 µV | 187 µV | 18 µV |
+
+![Fig. 6: Q error and Q spread at high Q](figures/fig6_highq_accuracy.png)
+
+![Fig. 7: noise vs. Q](figures/fig7_highq_noise.png)
 
 At high Q the ranking changes. Tow-Thomas keeps f0 accurate and is 7-10 times quieter, but its Q is the most
 sensitive to op-amp bandwidth (uncompensated Q enhancement). MFB holds Q best; Sallen-Key sits between.
