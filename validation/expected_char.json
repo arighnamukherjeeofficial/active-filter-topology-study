@@ -1,0 +1,1 @@
+{"T5_OpAmp_Char||f3_in_lt1128": {"v": 27583.179045389144, "rtol": 0.15, "note": "pole of 1 Meg with the + input capacitance needed to explain the Sallen-Key fc shift"}, "T5_OpAmp_Char||f3_in_lt1792": {"v": 11067.798546028884, "rtol": 0.15, "note": "pole of 1 Meg with the + input capacitance needed to explain the Sallen-Key fc shift"}}

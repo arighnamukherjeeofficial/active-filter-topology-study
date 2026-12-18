@@ -1,0 +1,57 @@
+* opamps.lib - op-amp models shared by every schematic of the study.
+* Pin order of every subcircuit: inn inp out  (matches the OpAmps\opamp symbol).
+*
+* ---------------------------------------------------------------------------
+* FOPAMP: linear single-pole op-amp
+*   AV = DC gain, GB = unity-gain frequency (Hz), RO = output resistance (ohm)
+.subckt FOPAMP inn inp out GB=10Meg AV=1Meg RO=50
+G1 0 n1 inp inn 1
+R1 n1 0 {AV}
+C1 n1 0 {1/(2*pi*GB)}
+E1 n2 0 n1 0 1
+Ro n2 out {RO}
+.ends FOPAMP
+*
+* ---------------------------------------------------------------------------
+* FOPAMP_NL: the same pole plus three non-linear effects
+*   1. input stage saturates (tanh), so the output slews at SR (V/s)
+*   2. output limited to +/-VS
+*   3. common-mode distortion: input-referred error CM2*Vcm^2 + CM3*Vcm^3,
+*      Vcm = (V(inp)+V(inn))/2. Zero when both inputs sit at virtual ground
+*      (MFB, Tow-Thomas); equal to the signal in a follower (Sallen-Key).
+.subckt FOPAMP_NL inn inp out GB=1Meg AV=100k RO=50 SR=0.3Meg VS=4.5 CM2=0 CM3=0
+Bvcm cm 0 V=(V(inp)+V(inn))/2
+Bcm inp ip V={CM2}*V(cm)*V(cm)+{CM3}*V(cm)*V(cm)*V(cm)
+B1 0 n1 I={SR/(2*pi*GB)}*tanh((V(ip)-V(inn))*{2*pi*GB/SR})
+R1 n1 0 {AV}
+C1 n1 0 {1/(2*pi*GB)}
+B2 n2 0 V=limit(V(n1),{-VS},{VS})
+Ro n2 out {RO}
+.ends FOPAMP_NL
+*
+* ---------------------------------------------------------------------------
+* FOPAMP_N: FOPAMP with input voltage noise EN (V/rtHz, white).
+*   RN = 6032.79 ohm gives 10 nV/rtHz at 27 C; the VCVS scales it to EN.
+.subckt FOPAMP_N inn inp out GB=1Meg AV=100k RO=50 EN=10n
+En ip inp x 0 {EN/10n}
+RN x 0 6032.79
+G1 0 n1 ip inn 1
+R1 n1 0 {AV}
+C1 n1 0 {1/(2*pi*GB)}
+E1 n2 0 n1 0 1
+Ro n2 out {RO}
+.ends FOPAMP_N
+*
+* ---------------------------------------------------------------------------
+* Real op-amps from the LTspice library, powered from +/-15 V, wrapped to 3 pins.
+.lib LTC.lib
+.subckt OA_LT1128 inn inp out
+XU inp inn vp vn out LT1128
+Vp vp 0 15
+Vn vn 0 -15
+.ends OA_LT1128
+.subckt OA_LT1792 inn inp out
+XU inp inn vp vn out LT1792
+Vp vp 0 15
+Vn vn 0 -15
+.ends OA_LT1792

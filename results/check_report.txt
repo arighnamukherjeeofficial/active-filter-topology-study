@@ -1,0 +1,17 @@
+PASS     T1_AC_GBW: 108 checks passed, 0 failed
+PASS     T2_IMD: 36 checks passed, 0 failed
+PASS     T2_THD: 108 checks passed, 0 failed
+PASS     T2_THD_Mechanisms: 180 checks passed, 0 failed
+PASS     T3_Noise: 168 checks passed, 0 failed
+PASS     T4_MonteCarlo: 36 checks passed, 0 failed
+PASS     T5_OpAmp_Char: 2 checks passed, 0 failed
+PASS     T5_Real_AC: 8 checks passed, 0 failed
+PASS     T5_Real_Noise: 84 checks passed, 0 failed
+INFO     T5_Real_THD: 0 checks passed, 0 failed (no prediction: results in CSV only)
+PASS     T5_TT_LoopGain: 20 checks passed, 0 failed
+PASS     T5_TT_StepCheck: 6 checks passed, 0 failed
+PASS     T6_HighQ_AC: 192 checks passed, 0 failed
+PASS     T6_HighQ_MC: 36 checks passed, 0 failed
+PASS     T6_HighQ_Noise: 36 checks passed, 0 failed
+
+14 files PASS, 0 FAIL

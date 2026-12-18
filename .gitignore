@@ -5,3 +5,4 @@ __pycache__/
 *.op.raw
 .DS_Store
 batch_run/
+*_preview.png

@@ -1,25 +1,22 @@
 @echo off
 rem ------------------------------------------------------------------
-rem  run_all.bat - runs every schematic of the study in LTspice batch
-rem  mode, one after another, with no manual steps.
+rem  run_all.bat - runs every schematic in the ltspice folder in LTspice
+rem  batch mode, one after another, then checks the results.
 rem
 rem  Usage (double-click, or from a Command Prompt in this folder):
-rem     run_all.bat            run all 32 schematics
-rem     run_all.bat 3          run only step 3 (folder 3_Noise)
-rem     run_all.bat 5 keepraw  run step 5 and keep the .raw waveform files
+rem     run_all.bat            run all 15 schematics
+rem     run_all.bat T2         run only the files whose name starts with T2
+rem     run_all.bat all keepraw   also keep the .raw waveform files
 rem
-rem  Output: batch_run\logs\<schematic>.log   (LTspice log, all .meas results)
-rem          batch_run\csv\<schematic>_results.csv and
-rem          batch_run\check_report.txt       (if Python is installed)
-rem  LTspice location: found automatically; to override, set LTSPICE first:
-rem     set LTSPICE=D:\Tools\LTspice\LTspice.exe
+rem  Output: results\logs\<schematic>.log   LTspice log with all .meas results
+rem          results\csv\<schematic>_results.csv and results\check_report.txt (needs Python)
+rem  LTspice is found automatically; to override:  set LTSPICE=D:\path\LTspice.exe
 rem ------------------------------------------------------------------
 setlocal EnableDelayedExpansion
 cd /d "%~dp0"
 
-set "STEP=%~1"
-if /i "%STEP%"=="all" set "STEP="
-if not defined STEP set "STEP=1 2 3 4 5"
+set "PAT=%~1"
+if /i "%PAT%"=="all" set "PAT="
 set "KEEPRAW=0"
 if /i "%~2"=="keepraw" set "KEEPRAW=1"
 
@@ -34,46 +31,39 @@ if not defined LTS (
   exit /b 1
 )
 echo Using "%LTS%"
-
-if not exist batch_run\logs mkdir batch_run\logs
+if not exist results\logs mkdir results\logs
 set /a N=0
 set /a BAD=0
 
-for %%S in (%STEP%) do for /d %%D in (%%S_*) do (
-  for /r "%%D" %%F in (*.asc) do (
-    set /a N+=1
-    echo [!N!] %%~nxF  started !time!
-    del /q "%%~dpnF.net" "%%~dpnF.log" 2>nul
-    rem 1. schematic -^> netlist   2. netlist -^> batch simulation
-    start "" /wait "%LTS%" -netlist "%%F"
-    if exist "%%~dpnF.net" (
-      start "" /wait "%LTS%" -b "%%~dpnF.net"
-    ) else (
-      start "" /wait "%LTS%" -b "%%F"
-    )
-    if exist "%%~dpnF.log" (
-      move /y "%%~dpnF.log" "batch_run\logs\%%~nF.log" >nul
-    ) else (
-      echo     no log produced for %%~nxF
-      set /a BAD+=1
-    )
-    del /q "%%~dpnF.net" 2>nul
-    if "!KEEPRAW!"=="0" del /q "%%~dpnF.raw" "%%~dpnF.op.raw" 2>nul
+for %%F in (ltspice\%PAT%*.asc) do (
+  set /a N+=1
+  echo [!N!] %%~nxF  started !time!
+  del /q "%%~dpnF.net" "%%~dpnF.log" 2>nul
+  start "" /wait "%LTS%" -netlist "%%~fF"
+  if exist "%%~dpnF.net" (
+    start "" /wait "%LTS%" -b "%%~dpnF.net"
+  ) else (
+    start "" /wait "%LTS%" -b "%%~fF"
   )
+  if exist "%%~dpnF.log" (
+    move /y "%%~dpnF.log" "results\logs\%%~nF.log" >nul
+  ) else (
+    echo     no log produced for %%~nxF
+    set /a BAD+=1
+  )
+  del /q "%%~dpnF.net" 2>nul
+  if "!KEEPRAW!"=="0" del /q "%%~dpnF.raw" "%%~dpnF.op.raw" 2>nul
 )
 
 echo.
-echo Finished: !N! schematics run, !BAD! without a log. Logs are in batch_run\logs
+echo Finished: !N! schematics run, !BAD! without a log. Logs are in results\logs
 echo.
-
 set "PY="
 where py >nul 2>nul && set "PY=py -3"
 if not defined PY where python >nul 2>nul && set "PY=python"
 if defined PY (
-  %PY% 7_Validation_Scripts\check_batch_run.py
-  echo Report saved to batch_run\check_report.txt
+  %PY% tools\check_results.py
 ) else (
-  echo Python not found: skipped the automatic comparison.
-  echo The results are in the .log files in batch_run\logs
+  echo Python not found: skipped the automatic check. Send the results\logs folder instead.
 )
 pause
