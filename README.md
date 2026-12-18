@@ -46,7 +46,8 @@ Component values are not typed in: they are computed in each schematic from the 
 
 ## How to reproduce everything
 
-Requirements: LTspice (any recent version; the logs here are from 26.2.1) and, optionally, Python 3 with numpy.
+Requirements: LTspice (any recent version; the logs here are from 26.2.1). Optional: Python 3 for the automatic check
+(standard library only), plus matplotlib for the figures and numpy and scipy for the validation scripts.
 
 1. Download the repository (Code > Download ZIP) and extract it to a short path such as `C:\Filters`.
 2. Double-click `run_all.bat`. It runs all 15 schematics (about 10-15 minutes) and writes the logs to `results\logs`.
@@ -72,7 +73,7 @@ To rebuild the predictions: see [validation/README_validation.md](validation/REA
 | `T5_Real_THD` | THD with real op-amps | LT1128, LT1792 | 0.5/2/8 V, 1/5 kHz |
 | `T5_Real_Noise` | Noise with real op-amps | LT1128, LT1792 | R = 1k-100k (7 values) |
 | `T5_TT_LoopGain` | Tow-Thomas loop gain at the stage-1 inverter output | LT1128, LT1792 | C_F = 0-47 pF |
-| `T5_TT_StepCheck` | Tow-Thomas step response: ringing and oscillation | LT1128, LT1792 | C_F = 0/10/22 pF |
+| `T5_TT_StepCheck` | Tow-Thomas step response: settling and sustained oscillation | LT1128, LT1792 | C_F = 0/10/22 pF |
 | `T5_OpAmp_Char` | Open-loop gain/phase and + input capacitance | LT1128, LT1792 | |
 | `T6_HighQ_AC` | f0 and Q accuracy at high Q | FOPAMP | Q = 1-10, GBW 1-100 MHz |
 | `T6_HighQ_MC` | f0 and Q spread: passive tolerance, op-amp GBW ±30 % | FOPAMP, 3 MHz | Q = 2/5/10, 300 runs |
@@ -177,7 +178,9 @@ point breaks both the inverter's own loop and the outer biquad loop, so this is 
 ![Fig. 5: Tow-Thomas phase margin vs. stabilising capacitor](figures/fig5_loopgain.png)
 
 Without the capacitor the LT1128 version oscillates (1.05 V peak-to-peak at the inverter output in the step
-test); with 10 or 22 pF it settles fully. 22 pF is used because 10 pF leaves only 35°, which rings.
+test); with 10 or 22 pF it settles fully. The step test cannot separate 10 pF from 22 pF: its ringing probe
+(100 kHz high-pass) mainly responds to the filter's own step response and reads the same in both cases.
+22 pF is chosen on the phase-margin data: 10 pF leaves 35°, below the usual 45° target; 22 pF gives 47°.
 The loop crosses over at 1.7-2.9 MHz, well below the 10 MHz expected from a 20 MHz single-pole op-amp with a
 feedback factor of 0.5. Test 5f shows why: the LT1128 model's open-loop gain falls faster than a single pole above
 1 MHz (8 dB at 2 MHz, unity at 3.75 MHz, phase -131° there), so |A·β| reaches 1 near 2-2.5 MHz; the op-amp's
@@ -195,6 +198,10 @@ Single stage, f0 = 10 kHz, 3 MHz op-amp (TL07x class), Q = 10:
 | Q spread, op-amp GBW ±30 % | 0.51 % | 0.14 % | 1.77 % |
 | Q spread, R 1 % and C 5 % | 2.0 % | 2.1 % | 2.6 % |
 | Output noise (10 nV/rtHz, 20 Hz-20 kHz) | 126 µV | 187 µV | 18 µV |
+
+All three stages use the equal-resistor design. At Q = 10 this gives Sallen-Key a 400:1 and MFB a 900:1 capacitor
+ratio, so part of the noise and sensitivity differences comes from the design rule, not only the topology;
+other designs (for example equal capacitors with gain) were not tested.
 
 ![Fig. 6: Q error and Q spread at high Q](figures/fig6_highq_accuracy.png)
 
@@ -219,8 +226,8 @@ For a **low-Q (Q ≤ 1.3), unity-gain Butterworth low-pass with equal-resistor d
 - Distortion differences are model-dependent: with good op-amps and C0G/film capacitors all three are far below
   -100 dB; with ceramic capacitors or op-amps with poor common-mode linearity the ranking is set by those effects.
 
-For **high Q (5-10)**: Tow-Thomas gives the most accurate and stable f0 and by far the lowest noise, but needs
-fast op-amps or Q compensation; MFB gives the most stable Q.
+For **high Q (5-10), equal-resistor designs**: Tow-Thomas gives the most accurate and stable f0 and by far the lowest
+noise, but needs fast op-amps or Q compensation; MFB gives the most stable Q.
 
 ## Assumptions and limitations
 - Simulation only; no hardware measurement.
