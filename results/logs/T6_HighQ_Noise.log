@@ -1,0 +1,109 @@
+LTspice 26.2.1 for Windows
+Circuit: C:\Users\arigh\Downloads\Filters_Revised_Tests\Filters_Revised_Tests\ltspice\T6_HighQ_Noise.net
+Start Time: Sat Dec 19 00:41:42 2026
+
+.step sel=1 qh=1
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step sel=2 qh=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step sel=3 qh=1
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step sel=1 qh=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step sel=2 qh=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step sel=3 qh=2
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step sel=1 qh=5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step sel=2 qh=5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step sel=3 qh=5
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step sel=1 qh=10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step sel=2 qh=10
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step sel=3 qh=10
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+C:\Users\arigh\Downloads\Filters_Revised_Tests\Filters_Revised_Tests\ltspice\T6_HighQ_Noise.net
+C:\Users\arigh\Downloads\Filters_Revised_Tests\Filters_Revised_Tests\ltspice\opamps.lib
+C:\Users\arigh\AppData\Local\LTspice\lib\sub\LTC.lib
+
+
+Measurement: en_1k
+  step	V(onoise)	at
+     1	2.12044941605e-08	1000
+     2	3.78914108978e-08	1000
+     3	4.92293921184e-08	1000
+     4	2.20176339383e-08	1000
+     5	3.89755250296e-08	1000
+     6	4.32906901437e-08	1000
+     7	2.67092499229e-08	1000
+     8	4.51092887488e-08	1000
+     9	4.03284587946e-08	1000
+    10	3.90823906571e-08	1000
+    11	6.21875457796e-08	1000
+    12	3.94705104156e-08	1000
+
+Measurement: vn_audio
+  step	INTEG(V(onoise))	FROM	TO
+     1	4.70104168213e-06	20	20000
+     2	7.09591673181e-06	20	20000
+     3	6.548535041e-06	20	20000
+     4	1.14295218754e-05	20	20000
+     5	1.7162591587e-05	20	20000
+     6	8.39955412688e-06	20	20000
+     7	4.43115068668e-05	20	20000
+     8	6.6174394157e-05	20	20000
+     9	1.27357229493e-05	20	20000
+    10	0.000125652347587	20	20000
+    11	0.00018664418645	20	20000
+    12	1.79291294578e-05	20	20000
+
+Measurement: vn_total
+  step	INTEG(V(onoise))	FROM	TO
+     1	2.84591657344e-05	1	10000000
+     2	2.90599535647e-05	1	10000000
+     3	2.8775106359e-05	1	10000000
+     4	3.05802923714e-05	1	10000000
+     5	3.35820928807e-05	1	10000000
+     6	2.92540373913e-05	1	10000000
+     7	5.37828444992e-05	1	10000000
+     8	7.41253522397e-05	1	10000000
+     9	3.07804295056e-05	1	10000000
+    10	0.000131012914979	1	10000000
+    11	0.000192198833405	1	10000000
+    12	3.32666280275e-05	1	10000000
+
+Total elapsed time: 0.622 seconds.

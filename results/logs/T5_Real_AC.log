@@ -1,0 +1,50 @@
+LTspice 26.2.1 for Windows
+Circuit: C:\Users\arigh\Downloads\Filters_Revised_Tests\Filters_Revised_Tests\ltspice\T5_Real_AC.net
+Start Time: Sat Dec 19 00:37:42 2026
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+Files loaded:
+C:\Users\arigh\Downloads\Filters_Revised_Tests\Filters_Revised_Tests\ltspice\T5_Real_AC.net
+C:\Users\arigh\Downloads\Filters_Revised_Tests\Filters_Revised_Tests\ltspice\opamps.lib
+C:\Users\arigh\AppData\Local\LTspice\lib\sub\LTC.lib
+
+fc_sk_lt1128: mag(V(out_sk_lt1128))=0.70711 AT 9935.37596362
+peak_sk_lt1128: MAX(mag(V(out_sk_lt1128)))=(-0.000580234746063dB,0°) FROM 10 TO 10000000
+g100k_sk_lt1128: mag(V(out_sk_lt1128))=(-80.1480754045dB,0°) at 100000
+g1m_sk_lt1128: mag(V(out_sk_lt1128))=(-118.843210077dB,0°) at 1000000
+g10m_sk_lt1128: mag(V(out_sk_lt1128))=(-80.5611879631dB,0°) at 10000000
+fc_mfb_lt1128: mag(V(out_mfb_lt1128))=0.70711 AT 9986.09862918
+peak_mfb_lt1128: MAX(mag(V(out_mfb_lt1128)))=(0.000596604020075dB,0°) FROM 10 TO 10000000
+g100k_mfb_lt1128: mag(V(out_mfb_lt1128))=(-80.0328611836dB,0°) at 100000
+g1m_mfb_lt1128: mag(V(out_mfb_lt1128))=(-157.559475661dB,0°) at 1000000
+g10m_mfb_lt1128: mag(V(out_mfb_lt1128))=(-204.254670867dB,0°) at 10000000
+fc_tt_lt1128: mag(V(out_tt_lt1128))=0.70711 AT 10140.5021512
+peak_tt_lt1128: MAX(mag(V(out_tt_lt1128)))=(0.0719738755845dB,0°) FROM 10 TO 10000000
+g100k_tt_lt1128: mag(V(out_tt_lt1128))=(-80.0217854499dB,0°) at 100000
+g1m_tt_lt1128: mag(V(out_tt_lt1128))=(-154.955530826dB,0°) at 1000000
+g10m_tt_lt1128: mag(V(out_tt_lt1128))=(-160.502220404dB,0°) at 10000000
+fc_sk_lt1792: mag(V(out_sk_lt1792))=0.70711 AT 9839.21616423
+peak_sk_lt1792: MAX(mag(V(out_sk_lt1792)))=(-7.59994988305e-06dB,0°) FROM 10 TO 10000000
+g100k_sk_lt1792: mag(V(out_sk_lt1792))=(-80.2951992508dB,0°) at 100000
+g1m_sk_lt1792: mag(V(out_sk_lt1792))=(-108.176733359dB,0°) at 1000000
+g10m_sk_lt1792: mag(V(out_sk_lt1792))=(-83.4959318706dB,0°) at 10000000
+fc_mfb_lt1792: mag(V(out_mfb_lt1792))=0.70711 AT 9987.21848447
+peak_mfb_lt1792: MAX(mag(V(out_mfb_lt1792)))=(0.00365679706535dB,0°) FROM 10 TO 10000000
+g100k_mfb_lt1792: mag(V(out_mfb_lt1792))=(-80.0195283465dB,0°) at 100000
+g1m_mfb_lt1792: mag(V(out_mfb_lt1792))=(-155.844003889dB,0°) at 1000000
+g10m_mfb_lt1792: mag(V(out_mfb_lt1792))=(-207.122850682dB,0°) at 10000000
+fc_tt_lt1792: mag(V(out_tt_lt1792))=0.70711 AT 10163.8695375
+peak_tt_lt1792: MAX(mag(V(out_tt_lt1792)))=(0.0942106707156dB,0°) FROM 10 TO 10000000
+g100k_tt_lt1792: mag(V(out_tt_lt1792))=(-79.9700696896dB,0°) at 100000
+g1m_tt_lt1792: mag(V(out_tt_lt1792))=(-151.0108457dB,0°) at 1000000
+g10m_tt_lt1792: mag(V(out_tt_lt1792))=(-166.278262849dB,0°) at 10000000
+
+Total elapsed time: 0.587 seconds.

@@ -1,0 +1,89 @@
+LTspice 26.2.1 for Windows
+Circuit: C:\Users\arigh\Downloads\Filters_Revised_Tests\Filters_Revised_Tests\ltspice\T5_TT_LoopGain.net
+Start Time: Sat Dec 19 00:39:33 2026
+
+.step cf=1e-15
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Early termination of direct N-R iteration.
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step cf=2e-12
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step cf=5e-12
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step cf=1e-11
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step cf=2.2e-11
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step cf=4.7e-11
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+Files loaded:
+C:\Users\arigh\Downloads\Filters_Revised_Tests\Filters_Revised_Tests\ltspice\T5_TT_LoopGain.net
+C:\Users\arigh\Downloads\Filters_Revised_Tests\Filters_Revised_Tests\ltspice\opamps.lib
+C:\Users\arigh\AppData\Local\LTspice\lib\sub\LTC.lib
+
+
+Measurement: f_cross_tt_lt1128
+  step	mag(V(a_inj_tt_lt1128)/V(v3_1_tt_lt1128))=1
+     1	1743545.25147
+     2	1727904.94835
+     3	1763716.09645
+     4	1926436.40155
+     5	2388501.92096
+     6	2892445.08094
+
+Measurement: pm_deg_tt_lt1128
+  step	V(a_inj_tt_lt1128)/V(v3_1_tt_lt1128)	at
+     1	(-9.64327466553e-16dB,-2.16484381045°)	1743545.25147
+     2	(-9.64327466553e-16dB,7.29354390612°)	1727904.94835
+     3	(-9.64327466553e-16dB,19.7999680622°)	1763716.09645
+     4	(0dB,34.6859130653°)	1926436.40155
+     5	(0dB,47.3611238711°)	2388501.92096
+     6	(-9.64327466553e-16dB,50.0708296095°)	2892445.08094
+
+Measurement: f_cross_tt_lt1792
+  step	mag(V(a_inj_tt_lt1792)/V(v3_1_tt_lt1792))=1
+     1	1301761.93909
+     2	1284164.70222
+     3	1289058.20821
+     4	1357966.5426
+     5	1637912.81551
+     6	2025428.12958
+
+Measurement: pm_deg_tt_lt1792
+  step	V(a_inj_tt_lt1792)/V(v3_1_tt_lt1792)	at
+     1	(1.92865493311e-15dB,32.6834333296°)	1301761.93909
+     2	(0dB,38.6362714933°)	1284164.70222
+     3	(0dB,46.8614027562°)	1289058.20821
+     4	(0dB,57.9545476948°)	1357966.5426
+     5	(-9.64327466553e-16dB,70.6941863955°)	1637912.81551
+     6	(0dB,74.7137964598°)	2025428.12958
+
+Total elapsed time: 1.867 seconds.

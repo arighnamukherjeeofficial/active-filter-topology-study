@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.raw
+*.net
+*.op.raw
+.DS_Store
+batch_run/
+*_preview.png

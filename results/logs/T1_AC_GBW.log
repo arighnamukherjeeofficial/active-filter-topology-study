@@ -1,0 +1,202 @@
+LTspice 26.2.1 for Windows
+Circuit: C:\Users\arigh\Downloads\Filters_Revised_Tests\Filters_Revised_Tests\ltspice\T1_AC_GBW.net
+Start Time: Sat Dec 19 00:33:05 2026
+
+.step gbw=100000
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step gbw=300000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step gbw=1000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step gbw=3000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step gbw=10000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step gbw=100000000
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+C:\Users\arigh\Downloads\Filters_Revised_Tests\Filters_Revised_Tests\ltspice\T1_AC_GBW.net
+C:\Users\arigh\Downloads\Filters_Revised_Tests\Filters_Revised_Tests\ltspice\opamps.lib
+C:\Users\arigh\AppData\Local\LTspice\lib\sub\LTC.lib
+
+
+Measurement: fc_sk
+  step	mag(V(out_sk))=0.70711
+     1	9652.39287195
+     2	9947.77727715
+     3	9994.94768397
+     4	9999.48903977
+     5	9999.94116983
+     6	9999.9494972
+
+Measurement: peak_sk
+  step	MAX(mag(V(out_sk)))	FROM	TO
+     1	(0.840254206214dB,0°)	10	10000000
+     2	(0.248454312748dB,0°)	10	10000000
+     3	(0.0554428844456dB,0°)	10	10000000
+     4	(0.0134041382081dB,0°)	10	10000000
+     5	(0.00275764632662dB,0°)	10	10000000
+     6	(0.000113900847154dB,0°)	10	10000000
+
+Measurement: g100k_sk
+  step	mag(V(out_sk))	at
+     1	(-87.2319627038dB,0°)	100000
+     2	(-82.1896476742dB,0°)	100000
+     3	(-80.5440506585dB,0°)	100000
+     4	(-80.1674041021dB,0°)	100000
+     5	(-80.0486854318dB,0°)	100000
+     6	(-80.0048314516dB,0°)	100000
+
+Measurement: g1m_sk
+  step	mag(V(out_sk))	at
+     1	(-92.3759158721dB,0°)	1000000
+     2	(-93.0779874823dB,0°)	1000000
+     3	(-98.3300475789dB,0°)	1000000
+     4	(-112.143630666dB,0°)	1000000
+     5	(-131.879531616dB,0°)	1000000
+     6	(-158.195432093dB,0°)	1000000
+
+Measurement: g10m_sk
+  step	mag(V(out_sk))	at
+     1	(-92.2579307874dB,0°)	10000000
+     2	(-92.2653323857dB,0°)	10000000
+     3	(-92.3441979332dB,0°)	10000000
+     4	(-92.99637888dB,0°)	10000000
+     5	(-98.1862153026dB,0°)	10000000
+     6	(-132.132979354dB,0°)	10000000
+
+Measurement: sbmin_sk
+  step	MIN(mag(V(out_sk)))	FROM	TO
+     1	(-94.9590502221dB,0°)	20000	10000000
+     2	(-100.152315738dB,0°)	20000	10000000
+     3	(-110.737330504dB,0°)	20000	10000000
+     4	(-122.523390637dB,0°)	20000	10000000
+     5	(-136.132262462dB,0°)	20000	10000000
+     6	(-162.611321683dB,0°)	20000	10000000
+
+Measurement: fc_mfb
+  step	mag(V(out_mfb))=0.70711
+     1	8907.49444008
+     2	9658.31016631
+     3	9903.61276281
+     4	9967.87708342
+     5	9990.3247442
+     6	9998.97345574
+
+Measurement: peak_mfb
+  step	MAX(mag(V(out_mfb)))	FROM	TO
+     1	(0.430240461481dB,0°)	10	10000000
+     2	(0.165286008054dB,0°)	10	10000000
+     3	(0.0405391543301dB,0°)	10	10000000
+     4	(0.0100301077657dB,0°)	10	10000000
+     5	(0.00205598334215dB,0°)	10	10000000
+     6	(6.31134389671e-05dB,0°)	10	10000000
+
+Measurement: g100k_mfb
+  step	mag(V(out_mfb))	at
+     1	(-87.8823158401dB,0°)	100000
+     2	(-82.1041252025dB,0°)	100000
+     3	(-80.4873484275dB,0°)	100000
+     4	(-80.1451269656dB,0°)	100000
+     5	(-80.041620554dB,0°)	100000
+     6	(-80.0041023963dB,0°)	100000
+
+Measurement: g1m_mfb
+  step	mag(V(out_mfb))	at
+     1	(-172.251725058dB,0°)	1000000
+     2	(-166.960383347dB,0°)	1000000
+     3	(-160.227383855dB,0°)	1000000
+     4	(-158.750386938dB,0°)	1000000
+     5	(-159.398404189dB,0°)	1000000
+     6	(-159.930271414dB,0°)	1000000
+
+Measurement: g10m_mfb
+  step	mag(V(out_mfb))	at
+     1	(-216.243639904dB,0°)	10000000
+     2	(-216.155681958dB,0°)	10000000
+     3	(-215.905536056dB,0°)	10000000
+     4	(-215.655574007dB,0°)	10000000
+     5	(-218.048214999dB,0°)	10000000
+     6	(-233.951271637dB,0°)	10000000
+
+Measurement: sbmin_mfb
+  step	MIN(mag(V(out_mfb)))	FROM	TO
+     1	(-216.243639904dB,0°)	20000	10000000
+     2	(-216.155681958dB,0°)	20000	10000000
+     3	(-215.905536056dB,0°)	20000	10000000
+     4	(-215.655574007dB,0°)	20000	10000000
+     5	(-218.048214999dB,0°)	20000	10000000
+     6	(-233.951271637dB,0°)	20000	10000000
+
+Measurement: fc_tt
+  step	mag(V(out_tt))=0.70711
+     1	10433.5172504
+     2	10587.7205784
+     3	10243.2197217
+     4	10087.0488199
+     5	10026.1933987
+     6	10002.5632808
+
+Measurement: peak_tt
+  step	MAX(mag(V(out_tt)))	FROM	TO
+     1	(5.71431029402dB,0°)	10	10000000
+     2	(1.34630064109dB,0°)	10	10000000
+     3	(0.272957480267dB,0°)	10	10000000
+     4	(0.0646952837712dB,0°)	10	10000000
+     5	(0.0134380730636dB,0°)	10	10000000
+     6	(0.000663199665515dB,0°)	10	10000000
+
+Measurement: g100k_tt
+  step	mag(V(out_tt))	at
+     1	(-93.4886495654dB,0°)	100000
+     2	(-82.9778554706dB,0°)	100000
+     3	(-80.5305856766dB,0°)	100000
+     4	(-80.1346666857dB,0°)	100000
+     5	(-80.0358196772dB,0°)	100000
+     6	(-80.0034353042dB,0°)	100000
+
+Measurement: g1m_tt
+  step	mag(V(out_tt))	at
+     1	(-178.373365352dB,0°)	1000000
+     2	(-169.774499696dB,0°)	1000000
+     3	(-158.437817854dB,0°)	1000000
+     4	(-156.684043289dB,0°)	1000000
+     5	(-158.535187593dB,0°)	1000000
+     6	(-159.833769291dB,0°)	1000000
+
+Measurement: g10m_tt
+  step	mag(V(out_tt))	at
+     1	(-184.402620515dB,0°)	10000000
+     2	(-184.27905312dB,0°)	10000000
+     3	(-183.95704839dB,0°)	10000000
+     4	(-183.928328081dB,0°)	10000000
+     5	(-190.018449013dB,0°)	10000000
+     6	(-226.095976547dB,0°)	10000000
+
+Measurement: sbmin_tt
+  step	MIN(mag(V(out_tt)))	FROM	TO
+     1	(-184.402620515dB,0°)	20000	10000000
+     2	(-184.27905312dB,0°)	20000	10000000
+     3	(-183.95704839dB,0°)	20000	10000000
+     4	(-183.928328081dB,0°)	20000	10000000
+     5	(-191.985047331dB,0°)	20000	10000000
+     6	(-226.095976547dB,0°)	20000	10000000
+
+Total elapsed time: 0.385 seconds.

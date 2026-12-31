@@ -1,0 +1,448 @@
+LTspice 26.2.1 for Windows
+Circuit: C:\Users\arigh\Downloads\Filters_Revised_Tests\Filters_Revised_Tests\ltspice\T5_Real_Noise.net
+Start Time: Sat Dec 19 00:37:43 2026
+
+.step sel=1 r=1000
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=2 r=1000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=3 r=1000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=4 r=1000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=5 r=1000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=6 r=1000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=1 r=2200
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=2 r=2200
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=3 r=2200
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=4 r=2200
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=5 r=2200
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=6 r=2200
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=1 r=4700
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=2 r=4700
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=3 r=4700
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=4 r=4700
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=5 r=4700
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=6 r=4700
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=1 r=10000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=2 r=10000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=3 r=10000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=4 r=10000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=5 r=10000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=6 r=10000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=1 r=22000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=2 r=22000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=3 r=22000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=4 r=22000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=5 r=22000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=6 r=22000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=1 r=47000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=2 r=47000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=3 r=47000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=4 r=47000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=5 r=47000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=6 r=47000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=1 r=100000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=2 r=100000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=3 r=100000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=4 r=100000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=5 r=100000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step sel=6 r=100000
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+Files loaded:
+C:\Users\arigh\Downloads\Filters_Revised_Tests\Filters_Revised_Tests\ltspice\T5_Real_Noise.net
+C:\Users\arigh\Downloads\Filters_Revised_Tests\Filters_Revised_Tests\ltspice\opamps.lib
+C:\Users\arigh\AppData\Local\LTspice\lib\sub\LTC.lib
+
+
+Measurement: en_1k
+  step	V(onoise)	at
+     1	8.84593109873e-09	1000
+     2	1.51278296556e-08	1000
+     3	1.66856999329e-08	1000
+     4	1.02857393713e-08	1000
+     5	1.863892507e-08	1000
+     6	2.90753643384e-08	1000
+     7	1.38581341957e-08	1000
+     8	2.33509620529e-08	1000
+     9	2.45739713023e-08	1000
+    10	1.36949527274e-08	1000
+    11	2.43200002359e-08	1000
+    12	3.37373009529e-08	1000
+    13	2.24826131046e-08	1000
+    14	3.70980934861e-08	1000
+    15	3.68454564637e-08	1000
+    16	1.89177296051e-08	1000
+    17	3.31651008878e-08	1000
+    18	4.18125729595e-08	1000
+    19	3.88724821221e-08	1000
+    20	6.24963973905e-08	1000
+    21	5.7389424768e-08	1000
+    22	2.68141633342e-08	1000
+    23	4.66684078049e-08	1000
+    24	5.51517516101e-08	1000
+    25	7.4166656816e-08	1000
+    26	1.16141244177e-07	1000
+    27	9.6823313811e-08	1000
+    28	3.9201076163e-08	1000
+    29	6.79641161128e-08	1000
+    30	7.72683463879e-08	1000
+    31	1.46424611103e-07	1000
+    32	2.25018311539e-07	1000
+    33	1.72074962279e-07	1000
+    34	5.69265168338e-08	1000
+    35	9.8522335179e-08	1000
+    36	1.0987528043e-07	1000
+    37	2.98802348198e-07	1000
+    38	4.54046869436e-07	1000
+    39	3.26077184809e-07	1000
+    40	8.27836217354e-08	1000
+    41	1.431780845e-07	1000
+    42	1.5815366794e-07	1000
+
+Measurement: vn_audio
+  step	INTEG(V(onoise))	FROM	TO
+     1	1.77014169767e-06	20	20000
+     2	2.78632662689e-06	20	20000
+     3	2.07325943159e-06	20	20000
+     4	2.54948793322e-06	20	20000
+     5	3.80479291934e-06	20	20000
+     6	3.6823015795e-06	20	20000
+     7	2.68483560433e-06	20	20000
+     8	4.22619644082e-06	20	20000
+     9	3.043225099e-06	20	20000
+    10	3.12605109886e-06	20	20000
+    11	4.77955110179e-06	20	20000
+    12	4.25173971884e-06	20	20000
+    13	4.18017079702e-06	20	20000
+    14	6.55682923251e-06	20	20000
+    15	4.54703187853e-06	20	20000
+    16	4.06462906887e-06	20	20000
+    17	6.35010959887e-06	20	20000
+    18	5.24495537518e-06	20	20000
+    19	6.8621518838e-06	20	20000
+    20	1.07027932541e-05	20	20000
+    21	7.04827983332e-06	20	20000
+    22	5.52498635413e-06	20	20000
+    23	8.80855977872e-06	20	20000
+    24	6.89554669974e-06	20	20000
+    25	1.23555786789e-05	20	20000
+    26	1.91857328194e-05	20	20000
+    27	1.18101792497e-05	20	20000
+    28	7.79583666454e-06	20	20000
+    29	1.27679728254e-05	20	20000
+    30	9.64938777528e-06	20	20000
+    31	2.31499777817e-05	20	20000
+    32	3.60770630132e-05	20	20000
+    33	2.0837323374e-05	20	20000
+    34	1.08580462546e-05	20	20000
+    35	1.85928194302e-05	20	20000
+    36	1.3743062108e-05	20	20000
+    37	4.4799591401e-05	20	20000
+    38	7.11871848869e-05	20	20000
+    39	3.92531222357e-05	20	20000
+    40	1.47432028474e-05	20	20000
+    41	2.74579958241e-05	20	20000
+    42	1.98906242647e-05	20	20000
+
+Measurement: vn_total
+  step	INTEG(V(onoise))	FROM	TO
+     1	4.87098492799e-06	1	10000000
+     2	5.41193340499e-06	1	10000000
+     3	4.93654224088e-06	1	10000000
+     4	1.02426712302e-05	1	10000000
+     5	1.06914943852e-05	1	10000000
+     6	1.06092010544e-05	1	10000000
+     7	5.42806405292e-06	1	10000000
+     8	6.50484516273e-06	1	10000000
+     9	5.49874520722e-06	1	10000000
+    10	1.07173447113e-05	1	10000000
+    11	1.14621169254e-05	1	10000000
+    12	1.10757189873e-05	1	10000000
+    13	6.51411051906e-06	1	10000000
+    14	8.55606997897e-06	1	10000000
+    15	6.52417971101e-06	1	10000000
+    16	1.12642483209e-05	1	10000000
+    17	1.25968293964e-05	1	10000000
+    18	1.16420443918e-05	1	10000000
+    19	8.87405026071e-06	1	10000000
+    20	1.2648934581e-05	1	10000000
+    21	8.56974466539e-06	1	10000000
+    22	1.22256131282e-05	1	10000000
+    23	1.47407339302e-05	1	10000000
+    24	1.26050105793e-05	1	10000000
+    25	1.43687952955e-05	1	10000000
+    26	2.15753912106e-05	1	10000000
+    27	1.3017859208e-05	1	10000000
+    28	1.4355223264e-05	1	10000000
+    29	1.93668429302e-05	1	10000000
+    30	1.45388039595e-05	1	10000000
+    31	2.58029754967e-05	1	10000000
+    32	3.9817942938e-05	1	10000000
+    33	2.20683074797e-05	1	10000000
+    34	1.87505589038e-05	1	10000000
+    35	2.87389452787e-05	1	10000000
+    36	1.81214899354e-05	1	10000000
+    37	4.91330002957e-05	1	10000000
+    38	7.80430408448e-05	1	10000000
+    39	4.10664039825e-05	1	10000000
+    40	2.7211817975e-05	1	10000000
+    41	4.83046391319e-05	1	10000000
+    42	2.48007986076e-05	1	10000000
+
+Measurement: dr_db
+  step	20*log10(10/sqrt(2)/vn_total)
+     1	123.237364328
+     2	122.322651166
+     3	123.121242893
+     4	116.781435385
+     5	116.408931799
+     6	116.476046448
+     7	122.296800767
+     8	120.724960776
+     9	122.184428114
+    10	116.387956053
+    11	115.804403355
+    12	116.102261477
+    13	120.712597592
+    14	118.344213484
+    15	120.699181737
+    16	115.955655724
+    17	114.984475092
+    18	115.669115025
+    19	118.027262361
+    20	114.948621114
+    21	118.330342396
+    22	115.244287069
+    23	113.619317898
+    24	114.978835753
+    25	113.84129289
+    26	110.310526459
+    27	114.698908639
+    28	113.849501016
+    29	111.248523437
+    30	113.739126432
+    31	108.756304244
+    32	104.988123646
+    33	110.114319516
+    34	111.529415695
+    35	107.820283534
+    36	111.825822
+    37	103.162234343
+    38	99.143016388
+    39	104.719966541
+    40	108.294548899
+    41	103.309923204
+    42	109.100386729
+
+Total elapsed time: 19.450 seconds.
