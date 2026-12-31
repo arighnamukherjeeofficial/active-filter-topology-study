@@ -12,12 +12,13 @@ and every one of them was checked against an independent prediction (1,020 check
 
 ## Contents
 1. [Repository structure](#repository-structure)
-2. [How to reproduce everything](#how-to-reproduce-everything)
-3. [The tests](#the-tests)
-4. [Results](#results)
-5. [Conclusions](#conclusions)
-6. [Assumptions and limitations](#assumptions-and-limitations)
-7. [Validation](#validation)
+2. [Circuits](#circuits)
+3. [How to reproduce everything](#how-to-reproduce-everything)
+4. [The tests](#the-tests)
+5. [Results](#results)
+6. [Conclusions](#conclusions)
+7. [Assumptions and limitations](#assumptions-and-limitations)
+8. [Validation](#validation)
 
 ---
 
@@ -31,7 +32,7 @@ and every one of them was checked against an independent prediction (1,020 check
 | `results/csv/` | One results table per schematic, made from its log |
 | `results/check_report.txt` | PASS/FAIL of every schematic against the independent predictions |
 | `tools/` | `check_results.py` (log parser and checker) and `expected.json` (the predictions) |
-| `figures/` | Figures 1-8, drawn from `results/csv` by `analysis/make_figures.py` |
+| `figures/` | Figures 1-8, drawn from `results/csv` by `analysis/make_figures.py`, and the circuit drawings from `analysis/make_schematics.py` |
 | `validation/` | Schematic generator, wiring checker and the independent solvers that produced the predictions |
 
 All three filters of a test sit in the same schematic, driven by one source, so each test is one file.
@@ -44,10 +45,38 @@ Component values are not typed in: they are computed in each schematic from the 
 | MFB, gain -1 per stage | C_ground = 3Q/(w0 R), C_feedback = 1/(3Q w0 R) |
 | Tow-Thomas | C = 1/(w0 R), R_Q = Q R |
 
+## Circuits
+
+One second-order low-pass section of each topology. All resistors marked R are 10 kΩ.
+
+**Sallen-Key (unity gain)**
+
+![Sallen-Key section](figures/circuit_sallen_key.png)
+
+**Multiple feedback (MFB, gain -1)**
+
+![MFB section](figures/circuit_mfb.png)
+
+**Tow-Thomas** (U1 lossy integrator, U2 integrator and output, U3 inverter; C_F only with the real op-amps)
+
+![Tow-Thomas section](figures/circuit_tow_thomas.png)
+
+Component values (R = 10 kΩ, f0 = 10 kHz):
+
+| Topology | Part | Butterworth stage 1 (Q = 0.5412) | Butterworth stage 2 (Q = 1.3066) | High-Q stage (Q = 10) |
+|---|---|---|---|---|
+| Sallen-Key | C1 (feedback) | 1.723 nF | 4.159 nF | 31.83 nF |
+| | C2 (ground) | 1.470 nF | 609.1 pF | 79.58 pF |
+| MFB | C1 (ground) | 2.584 nF | 6.238 nF | 47.75 nF |
+| | C2 (feedback) | 980.3 pF | 406.0 pF | 53.05 pF |
+| Tow-Thomas | C (both integrators) | 1.592 nF | 1.592 nF | 1.592 nF |
+| | R_Q | 5.412 kΩ | 13.07 kΩ | 100.0 kΩ |
+| | C_F (real op-amps) | 22 pF | 22 pF | - |
+
 ## How to reproduce everything
 
 Requirements: LTspice (any recent version; the logs here are from 26.2.1). Optional: Python 3 for the automatic check
-(standard library only), plus matplotlib for the figures and numpy and scipy for the validation scripts.
+(standard library only), plus matplotlib for the figures (and schemdraw for the circuit drawings) and numpy and scipy for the validation scripts.
 
 1. Download the repository (Code > Download ZIP) and extract it to a short path such as `C:\Filters`.
 2. Double-click `run_all.bat`. It runs all 15 schematics (about 10-15 minutes) and writes the logs to `results\logs`.
@@ -56,7 +85,7 @@ Requirements: LTspice (any recent version; the logs here are from 26.2.1). Optio
 To run one test: `run_all.bat T2` (any name prefix). To look at waveforms, open a schematic in LTspice,
 click Run and click an `out_...` label. Keep `opamps.lib` next to the schematics.
 
-To redraw the figures: `python analysis/make_figures.py`.
+To redraw the figures: `python analysis/make_figures.py`. To redraw the circuits: `python analysis/make_schematics.py`.
 To rebuild the predictions: see [validation/README_validation.md](validation/README_validation.md).
 
 ## The tests
